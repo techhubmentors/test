@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="mb-3">Students</h2>
+<a href="{{ url_for('main.add_student') }}" class="btn btn-primary mb-3">Add Student</a>
+
+<table class="table table-bordered bg-white">
+  <thead>
+    <tr><th>ID</th><th>Name</th><th>Email</th><th>Age</th><th>Actions</th></tr>
+  </thead>
+  <tbody>
+  {% for s in students %}
+    <tr>
+      <td>{{ s.id }}</td>
+      <td>{{ s.name }}</td>
+      <td>{{ s.email }}</td>
+      <td>{{ s.age }}</td>
+      <td>
+        <a class="btn btn-sm btn-warning" href="{{ url_for('main.edit_student', id=s.id) }}">Edit</a>
+        <a class="btn btn-sm btn-danger" href="{{ url_for('main.delete_student', id=s.id) }}">Delete</a>
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

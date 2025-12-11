@@ -1,0 +1,111 @@
+/* GLOBAL DARK APPLE BACKGROUND */
+html, body {
+    background: #1c1c1e;   /* Apple-style dark background */
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+    color: #ffffff;
+}
+
+/* Container that centers the form */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 60px;
+}
+
+/* Apple-style dark card */
+.form-card {
+    background: #2c2c2e;  
+    padding: 40px;
+    width: 420px;          /* Compact, clean width */
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.07);
+    box-shadow: 0px 8px 24px rgba(0,0,0,0.35);
+}
+
+/* Title */
+.page-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Label text */
+.input-label {
+    color: #d2d2d7;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+/* Apple-style dark input fields */
+.input-dark {
+    background: #1c1c1e;
+    border: 1px solid #3a3a3c;
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+    font-size: 0.95rem;
+}
+
+.input-dark::placeholder {
+    color: #8e8e93; /* Apple placeholder grey */
+}
+
+.input-dark:focus {
+    border-color: #0a84ff;  /* Apple blue focus */
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(10,132,255,0.35);
+}
+
+/* APPLE GREEN SUBMIT BUTTON */
+.btn-submit {
+    background-color: #30d158;   /* Apple's iOS green */
+    border: none;
+    color: black;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: 0.25s;
+}
+
+.btn-submit:hover {
+    background-color: #32e968;
+    transform: translateY(-1px);
+}
+
+/* Cancel button */
+.btn-cancel {
+    background-color: #3a3a3c;
+    color: #ffffff;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.btn-cancel:hover {
+    background-color: #48484a;
+}
+.btn-cancel {
+    background-color: #3a3a3c;      /* Apple grey button */
+    color: #ffffff;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.25s ease;
+}
+
+.btn-cancel:hover {
+    background-color: #4a4a4c;
+    transform: translateY(-1px);
+}
